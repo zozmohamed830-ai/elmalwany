@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#090d1a" />
+  <meta name="description" content="كل حسابات El Malwany الرسمية في مكان واحد" />
+  <title>El Malwany — حساباتي الرسمية</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <div class="noise"></div>
+
+  <main class="container">
+    <section class="profile" aria-label="الملف الشخصي">
+      <label class="avatar-wrap" for="profileImageInput" title="تغيير صورة البروفايل">
+        <div class="avatar">
+          <img id="profileImage" src="profile.jpg" alt="صورة El Malwany" />
+          <span id="avatarFallback">EM</span>
+        </div>
+        <span class="online-dot" title="حالة البث"></span>
+        <input id="profileImageInput" type="file" accept="image/*" hidden />
+      </label>
+      <div class="official-badge">حسابات رسمية</div>
+      <h1>El Malwany</h1>
+      <p>جميع حساباتي الرسمية في مكان واحد <span class="wave">👋</span></p>
+      <div class="stream-status offline" id="streamStatus" role="status" aria-live="polite">
+        <span class="status-dot"></span>
+        <span class="status-text">جاري التحقق من البث...</span>
+      </div>
+    </section>
+
+    <section class="links" aria-label="روابط الحسابات">
+      <a class="link-card" href="https://kick.com/7amza-mo" target="_blank" rel="noopener noreferrer" data-platform="Kick">
+        <span class="icon kick-icon">K</span>
+        <span class="copy"><strong>Kick</strong><small id="kickStatusText">تحقق من حالة البث</small></span>
+        <span class="arrow">↗</span>
+      </a>
+
+      <a class="link-card" href="https://youtube.com/@hamzaelmalwany?si=kGb833NJfmBo2q8a" target="_blank" rel="noopener noreferrer" data-platform="YouTube">
+        <span class="icon youtube-icon">▶</span>
+        <span class="copy"><strong>YouTube</strong><small>شاهد أحدث الفيديوهات</small></span>
+        <span class="arrow">↗</span>
+      </a>
+
+      <a class="link-card" href="https://www.instagram.com/hamza.elmalwany?cnvx=MWs3dXJyd3JhaGRxeg==" target="_blank" rel="noopener noreferrer" data-platform="Instagram">
+        <span class="icon instagram-icon">◎</span>
+        <span class="copy"><strong>Instagram</strong><small>تابع قصصي ومنشوراتي</small></span>
+        <span class="arrow">↗</span>
+      </a>
+
+      <a class="link-card" href="https://www.tiktok.com/@gta.kayan.edits?_r=1&_t=ZS-9CX0gqDyhxY" target="_blank" rel="noopener noreferrer" data-platform="TikTok">
+        <span class="icon tiktok-icon">♪</span>
+        <span class="copy"><strong>TikTok</strong><small>أجدد المقاطع القصيرة</small></span>
+        <span class="arrow">↗</span>
+      </a>
+
+      <a class="link-card" href="https://discord.gg/PCkaKYRCu" target="_blank" rel="noopener noreferrer" data-platform="Discord">
+        <span class="icon discord-icon">♫</span>
+        <span class="copy"><strong>Discord</strong><small>نتقابل ونلعب معًا</small></span>
+        <span class="arrow">↗</span>
+      </a>
+    </section>
+
+    <footer>
+      <span class="copyright">© <span id="year"></span> El Malwany</span>
+      <span class="maker">Made by <strong>Hamza</strong></span>
+    </footer>
+  </main>
+
+  <div class="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
